@@ -1,0 +1,17 @@
+# Runwick is deployed on BNB Smart Chain mainnet, chain ID 56. The compiler settings are those of the verified contracts.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = []
+remappings = ["@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/"]
+solc_version = "0.8.24"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+
+[rpc_endpoints]
+bsc = "https://bsc-dataseed.bnbchain.org"
+
+[lint]
+lint_on_build = false
